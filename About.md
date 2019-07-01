@@ -6,8 +6,8 @@ To get help you need to send 'help' to the bot.
 
 To reserve time slot send prefer time interval in one of the next format:
 
--HH:MM-HH:MM
--HH.MM-HH.MM
+*HH:MM-HH:MM
+*HH.MM-HH.MM
 
 To see already booked time slots send 'list' command to the bot.
 

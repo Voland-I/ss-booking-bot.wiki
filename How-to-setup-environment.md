@@ -8,7 +8,7 @@ To create virtual environment for the project you can use [virtualenv](https://v
 ```
 <some/working/dir>$ virtualenv <env_name>
 ```
-It will create directory <env_name> in <some/working/dir>. 
+This command will creates directory <env_name> in <some/working/dir>. 
 Next you need to activate already created environment:
 ```
 <some/working/dir>$ source <env_name/bin/activate

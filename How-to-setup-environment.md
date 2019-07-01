@@ -21,7 +21,7 @@ $ pip3 install -U pip
 $ pip3 install -r requirements.txt
 ```
 
-Then you have install [Microsoft Bot Framework Emulator](https://github.com/microsoft/BotFramework-Emulator)
+Then you have to install [Microsoft Bot Framework Emulator](https://github.com/microsoft/BotFramework-Emulator)
 
 To run bot localy open terminal and enter next commands:
 ```

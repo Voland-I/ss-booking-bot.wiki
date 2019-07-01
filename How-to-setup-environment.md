@@ -1,3 +1,5 @@
+Make sure that you use python version 3.7.
+ 
 Clone project repository:
 `$ git clone https://github.com/Voland-I/ss-booking-bot.git`
 
@@ -5,13 +7,17 @@ To create virtual environment for the project you can use [virtualenv](https://v
 
 ```
 <some/working/dir>$ virtualenv <env_name>
-<some/working/dir>$ source <some/working/dir/env_name/bin/activate
+```
+It will create directory <env_name> in <some/working/dir>. 
+Next you need to activate already created environment:
+```
+<some/working/dir>$ source <env_name/bin/activate
 ```
 
 When environment activated you need to install all requirenments:
 
 ```
-$ python -m pip install --upgrade pip !? 
+$ pip3 install -U pip
 $ pip3 install -r requirements.txt
 ```
 
